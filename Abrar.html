@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abrar Mohammed | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#141414;
+    color:white;
+}
+
+.hero{
+    height:100vh;
+    background:linear-gradient(to top, rgba(20,20,20,1), rgba(20,20,20,0.5)),
+    url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding:80px;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.hero h1{
+    font-size:70px;
+    color:#E50914;
+}
+
+.hero h2{
+    font-size:30px;
+    margin-top:10px;
+}
+
+.hero p{
+    margin-top:20px;
+    line-height:1.7;
+    font-size:18px;
+}
+
+.buttons{
+    margin-top:30px;
+}
+
+.btn{
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:5px;
+    margin-right:10px;
+    font-weight:bold;
+}
+
+.btn-primary{
+    background:#E50914;
+    color:white;
+}
+
+.btn-secondary{
+    background:#333;
+    color:white;
+}
+
+.section{
+    padding:50px;
+}
+
+.section h2{
+    margin-bottom:20px;
+    color:#E50914;
+    font-size:32px;
+}
+
+.row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.card{
+    background:#222;
+    padding:20px;
+    border-radius:10px;
+    width:300px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    background:#333;
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.skill{
+    background:#E50914;
+    padding:10px 15px;
+    border-radius:20px;
+    display:inline-block;
+    margin:5px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#000;
+    margin-top:50px;
+}
+
+.contact a{
+    color:#E50914;
+    text-decoration:none;
+}
+
+@media(max-width:768px){
+    .hero{
+        padding:30px;
+    }
+
+    .hero h1{
+        font-size:45px;
+    }
+
+    .hero h2{
+        font-size:22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>ABRAR Mohammed</h1>
+        <h2>Membership Specialist | Content Moderator | Aspiring IT Professional</h2>
+
+        <p>
+            Experienced professional with a background in membership management,
+            customer engagement, content moderation, reporting, and operations.
+            Skilled in Power BI, HTML, Java Basics, Python Basics, Web Scraping,
+            CRM tools, and data analysis.
+        </p>
+
+        <div class="buttons">
+            <a href="#contact" class="btn btn-primary">Hire Me</a>
+            <a href="#experience" class="btn btn-secondary">View Experience</a>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Skills</h2>
+
+    <div>
+        <span class="skill">Membership Management</span>
+        <span class="skill">Customer Relations</span>
+        <span class="skill">Power BI</span>
+        <span class="skill">HTML</span>
+        <span class="skill">Java Basics</span>
+        <span class="skill">Python Basics</span>
+        <span class="skill">Scrapy</span>
+        <span class="skill">Excel</span>
+        <span class="skill">Data Analysis</span>
+        <span class="skill">CRM Tools</span>
+        <span class="skill">Reporting</span>
+        <span class="skill">Communication</span>
+    </div>
+</section>
+
+<section class="section" id="experience">
+    <h2>Work Experience</h2>
+
+    <div class="row">
+
+        <div class="card">
+            <h3>ITServe Alliance (April 2024 - Present)</h3>
+            <h4>Membership Specialist</h4>
+            <br>
+            <p>
+                • Managed membership renewals and retention initiatives.<br>
+                • Coordinated member communications and engagement activities.<br>
+                • Prepared renewal reports and performance dashboards.<br>
+                • Worked closely with leadership and chapter representatives.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Accenture (February 2020 to February 2024)</h3>
+            <h4>Content Moderator</h4>
+            <br>
+            <p>
+                • Reviewed and moderated user-generated content.<br>
+                • Ensured compliance with platform policies.<br>
+                • Maintained quality and accuracy standards.<br>
+                • Handled sensitive content while meeting productivity goals.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2>Projects</h2>
+
+    <div class="row">
+
+        <div class="card">
+            <h3>Membership Renewal Dashboard</h3>
+            <p>
+                Created reporting dashboards to track expired, renewed,
+                and active memberships using Excel and Power BI.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Web Scraping Project</h3>
+            <p>
+                Built basic web scraping scripts using Python Scrapy
+                to collect and organize data from websites.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Business Reports</h3>
+            <p>
+                Prepared performance reports and membership analytics
+                for management review and decision making.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2>Education</h2>
+
+    <div class="row">
+
+    <div class="card">
+        <h3>Bachelor's Degree</h3>
+        <p>Bachelor of Commerce(general).</p>
+    </div>
+
+    <div class="card">
+        <h4>Master's Degree</h4>
+        <p>
+Master of Business Administration (Finance).
+</p>
+    </div>
+
+</section>
+
+<section class="section">
+    <h2>Currently Learning</h2>
+
+    <div class="row">
+
+    <div class="card">
+        <h3>Learning</h3>
+        <p>
+Java Fundamentals,
+Python Fundamentals,
+Web Scraping with Scrapy,
+AI Prompting & Research Tools.</p>
+    </div>
+
+ 
+
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact</h2>
+
+    <div class="contact">
+        <p>Email: abrarmd370@gmail.com</p>
+        <p>Phone: +91 8106032537</p>
+        <p>LinkedIn: https://www.linkedin.com/in/mohd-abrar-8a1b662aa</p>
+        
+    </div>
+</section>
+
+
+
+<footer>
+    <p>© 2026 Abrar Mohammed | Portfolio Website</p>
+</footer>
+
+</body>
+</html>
